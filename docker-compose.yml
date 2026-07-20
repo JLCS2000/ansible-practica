@@ -1,0 +1,49 @@
+services:
+  servidor1:
+    build: ./docker
+    container_name: servidor1
+    hostname: servidor1
+    ports:
+      - "2201:22"
+    networks:
+      - ansible-net
+
+  servidor2:
+    build: ./docker
+    container_name: servidor2
+    hostname: servidor2
+    ports:
+      - "2202:22"
+    networks:
+      - ansible-net
+
+  servidor3:
+    build: ./docker
+    container_name: servidor3
+    hostname: servidor3
+    ports:
+      - "2203:22"
+    networks:
+      - ansible-net
+
+  servidor4:
+    build: ./docker
+    container_name: servidor4
+    hostname: servidor4
+    ports:
+      - "2204:22"
+    networks:
+      - ansible-net
+
+  servidor5:
+    build: ./docker
+    container_name: servidor5
+    hostname: servidor5
+    ports:
+      - "2205:22"
+    networks:
+      - ansible-net
+
+networks:
+  ansible-net:
+    driver: bridge

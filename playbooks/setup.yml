@@ -1,0 +1,7 @@
+---
+- name: Verificar conectividad
+  hosts: servidores
+  become: yes
+  tasks:
+    - name: Ping
+      ping:
